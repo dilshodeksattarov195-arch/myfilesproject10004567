@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionpalidate",
+        "uuid": 21665848,
+        "checksum": "fgvg4"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
